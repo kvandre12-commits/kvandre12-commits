@@ -1,43 +1,45 @@
-# Kurtis Joel Van Dress
+# SHARPEDGE
+### Independent engineering laboratory · Kurtis Van Dress
 
-**Independent AI Infrastructure & Systems Engineering | SharpEdge**
+**Build systems that can be tested, interrupted, recovered and trusted.**
 
-Retail operations team lead transitioning into technology. I develop AI-assisted systems with an emphasis on reliability, reproducibility, explicit authority boundaries and resource-constrained computing. My development environment is primarily Android/Termux, with remote CI for heavier workloads.
+SharpEdge explores how humans and AI agents can work together across constrained devices, distributed computation and consequential decision systems. The laboratory is operated from an Android/Termux workstation, with remote compute for heavier workloads.
 
-## Start here — engineering evidence
+## The laboratory
 
-- **Upstream contribution:** [Code Puppy PR #885](https://github.com/mpfaffenberger/code_puppy/pull/885) — merged event-loop ownership fix for messaging futures, with regression tests.
-- **Crash recovery:** [SharpEdge engineering evidence](https://github.com/kvandre12-commits/SharpEdge-System/blob/main/docs/RECRUITER_EVIDENCE.md) — synthetic process-death recovery, immutable evidence and idempotent review publication; includes reproduction commands and explicit limits.
-- **Formal verification:** [Lean replay](https://github.com/kvandre12-commits/sharpedge-lean-replay) — pinned Beal artifact replay with successful Comparator/default-kernel acceptance. Independent reproduction, not proof authorship.
-
-## Selected projects
-
-| Project | Engineering focus |
+| Research program | Working artifacts |
 | --- | --- |
-| [SharpEdge-System](https://github.com/kvandre12-commits/SharpEdge-System) | Python/SQLite market-data pipelines, deterministic decisions and human-governed agent workflows |
-| [Agent Isolation Lab](https://github.com/kvandre12-commits/sharpedge-agent-isolation-lab) | Effective tool permissions, prompt isolation, regression probes and documented containment gaps |
-| [BlackForge](https://github.com/kvandre12-commits/sharpedge-blackforge) | Rust procedural graphics, frame-indexed rendering and checkpointed range rendering |
-| [Inference Measurement Audit](https://github.com/kvandre12-commits/sharpedge-inference-measurement-audit) | Frozen measurement protocols, raw trials, negative results and clean-environment reproduction |
-| [DroidPuppy](https://github.com/kvandre12-commits/DroidPuppy) | Android-native overlay for upstream Code Puppy, browser bridging and mobile automation |
-| [Lean Replay](https://github.com/kvandre12-commits/sharpedge-lean-replay) | Evidence-preserving formal artifact verification |
+| **Governed intelligence** | [SharpEdge System](https://github.com/kvandre12-commits/SharpEdge-System) · [Model Board](https://github.com/kvandre12-commits/model-board) |
+| **Agent runtime engineering** | [DroidPuppy](https://github.com/kvandre12-commits/DroidPuppy) · [Agent Isolation Lab](https://github.com/kvandre12-commits/sharpedge-agent-isolation-lab) |
+| **Computational graphics** | [BlackForge](https://github.com/kvandre12-commits/sharpedge-blackforge) — procedural Rust film engine |
+| **Verification and measurement** | [Lean Replay](https://github.com/kvandre12-commits/sharpedge-lean-replay) · [Inference Measurement Audit](https://github.com/kvandre12-commits/sharpedge-inference-measurement-audit) |
 
-Additional work: [Model Board](https://github.com/kvandre12-commits/model-board) (sanitized read-only agent governance experiment), [pup-lint](https://github.com/kvandre12-commits/pup-lint) (Python developer tooling), and [Warren Area Price Reports](https://github.com/kvandre12-commits/Warren-Area-Price-Reports) (applied retail analytics).
+## Evidence, not promises
 
-## Engineering principles
+| Demonstration | Result documented | Inspect |
+| --- | --- | --- |
+| Upstream asynchronous messaging fix | Merged contribution | [Code Puppy #885](https://github.com/mpfaffenberger/code_puppy/pull/885) |
+| Process-death recovery | Exactly-once review publication in synthetic demo | [Recovery evidence](https://github.com/kvandre12-commits/SharpEdge-System/blob/main/docs/RECRUITER_EVIDENCE.md) |
+| Formal artifact replay | Comparator accepted pinned Beal artifact | [Run 7](https://github.com/kvandre12-commits/sharpedge-lean-replay/actions/runs/50582966985) |
+| Agent tool isolation | Reproduced permission leakage and tested remediation; residual gaps documented | [Lab notebook](https://github.com/kvandre12-commits/sharpedge-agent-isolation-lab) |
+| Streaming inference measurement | Frozen protocols, raw trials and reproduction package | [Replication package](https://github.com/kvandre12-commits/sharpedge-inference-measurement-audit) |
 
-- Separate observation, learning and authorization.
-- Preserve failure history and publish limitations alongside results.
-- Prefer reproducible tests and reviewable changes over unsupported claims.
-- Credit upstream projects and distinguish independent reproduction from original research.
+## Design doctrine
 
-I direct the problems, system design, acceptance criteria and consequential decisions; AI coding agents assist with implementation, testing and documentation. I welcome technical review of both the artifacts and my engineering decisions.
+```text
+Observe -> Evaluate -> Verify -> Human authorization
+                 |
+                 +--> Preserve evidence and failures
+```
 
-**Tools:** Python · Rust · SQLite · Git · GitHub Actions · Linux/Termux · Android · Lean 4
+A model's recommendation is not authorization. A passing test is not a universal guarantee. A reproduced proof is not proof authorship. A benchmark is only as useful as its measurement protocol.
 
-## About me
+SharpEdge uses AI-assisted development openly. I direct the research questions, system design, acceptance criteria and consequential decisions. Upstream authors retain credit for their work.
 
-I come from precision craft: a butcher works through sharp tools, but the judgment remains human. I bring that same approach to engineering — clean structure, deliberate changes, and accountability for results.
+## The operator
 
-I'm seeking opportunities in AI infrastructure, developer tooling, systems reliability and software engineering.
+I'm Kurtis Van Dress, a butcher by trade and an independent systems builder. Precision craft taught me that tools extend human capability without replacing human judgment.
 
-*Use our powers for good — give back.*
+I build in public where appropriate, contribute fixes upstream, and welcome technical collaboration and opportunities in AI infrastructure, developer tooling and systems reliability.
+
+**Use our powers for good — give back.**
